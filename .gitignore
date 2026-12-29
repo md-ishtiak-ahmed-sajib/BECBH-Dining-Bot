@@ -1,0 +1,19 @@
+# Local credentials; the placeholder template is safe to keep.
+.env
+.env.*
+!.env.example
+*credentials*.json
+*script-properties*.json
+*script-properties*.txt
+.clasprc.json
+
+backups/
+private/
+exports/
+tmp/
+node_modules/
+*.csv
+*.xlsx
+*.log
+*.zip
+.clasp.json
